@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess the Rule</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'uva-blue': '#232D4B',
+              'uva-orange': '#E57200',
+              'rotunda-tan': '#DAD5C9',
+              'jefferson-blue': '#007BAC',
+              'uva-white': '#FFFFFF',
+            },
+            fontFamily: {
+              sans: ['"Franklin Gothic"', 'Arial', 'sans-serif'],
+              serif: ['"Georgia"', 'serif']
+            }
+          }
+        }
+      }
+    </script>
+    <!-- Load React and ReactDOM -->
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+  </head>
+  <body class="bg-rotunda-tan">
+    <div id="root"></div>
+    <!-- Load the bundled app -->
+    <script src="app.js"></script>
+  </body>
+</html>
